@@ -47,5 +47,5 @@
 
 ## Convention
 
-- [git 컨벤션](git-convention)
-- [코딩 컨벤션](code-convention)
+- [코딩 컨벤션](git-convention)
+- [프로젝트 규칙](code-convention)
