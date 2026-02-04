@@ -69,25 +69,42 @@
 ## 페이지 구조
 
 ```
-MAIN
- ├─ 로그인
- ├─ 회원가입
- ├─ 반찬 목록
- │    └─ 반찬 상세
- │         └─ 리뷰
+MAIN (/)
+ ├─ 홈 (/home)
+ ├─ 로그인 (/login)
+ ├─ 회원가입 (/signup)
+ ├─ 계정 관리 (/account)
+ ├─ 반찬 목록 (/products)
+ │    └─ 반찬 상세 (/products/[productId])
+ │         └─ 리뷰 (/review)
+ │              ├─ 리뷰 작성 (/review/write)
+ │              └─ 리뷰 수정 (/review/edit)
  │
- ├─ 구독권 목록
- │    └─ 구독권 상세
+ ├─ 주부(판매자) 목록 (/sellers)
+ │    └─ 판매자 상세 (/sellers/[sellerId])
  │
- ├─ 장바구니
- │    └─ 구매 페이지
+ ├─ 장바구니 (/cart)
+ │    └─ 구매 페이지 (/checkout)
+ │         └─ 구매 완료 (/checkout/complete)
  │
- ├─ 찜 목록
+ ├─ 찜 목록 (/wishlist)
  │
- └─ 마이페이지
-      ├─ 구매한 반찬 목록
-      ├─ 구매한 구독권 목록
-      └─ (판매자) 나의 반찬 관리
+ ├─ 검색 (/search)
+ │
+ ├─ 어바웃 (/about)
+ │
+ └─ 마이페이지 (/mypage)
+      ├─ 구매한 반찬 목록 (/mypage/purchases)
+      │    └─ 구매 상세 (/mypage/purchases/[id])
+      │         └─ 주문 상태 조회 (/mypage/purchases/[id]/complete)
+      ├─ 구독권 (/mypage/subscription)
+      ├─ 주문 내역 관리 (/mypage/orders)
+      ├─ 본인 인증 (/mypage/verify)
+      ├─ 공유주방 지도 (/mypage/map)
+      ├─ 고객센터 (/mypage/support)
+      └─ (판매자) 나의 반찬 관리 (/mypage/banchan)
+           ├─ 반찬 등록 (/mypage/banchan/new)
+           └─ 반찬 수정 (/mypage/banchan/[id]/edit)
 
 ```
 
