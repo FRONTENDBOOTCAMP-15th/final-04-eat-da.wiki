@@ -55,5 +55,5 @@
 
 ## Convention
 
-- [코딩 컨벤션](code-convention)
+- [코딩 컨벤션](code‐convention)
 - [프로젝트 규칙](Project_Rules)
