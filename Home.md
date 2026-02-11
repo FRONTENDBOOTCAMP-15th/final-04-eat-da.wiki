@@ -22,11 +22,11 @@
 | :---: | :---: |
 | <img src="https://avatars.githubusercontent.com/u/92305322?v=4" width="200"/> | <img src="https://avatars.githubusercontent.com/u/225927416?v=4" width="200"/> |
 | **PM** | **발표** |
-| **메인 페이지/장바구니/<br>위시리스트/구매 페이지**  | **로그인&회원가입/<br>리뷰 페이지/서비스 소개**  |
+| **메인 페이지/장바구니/<br>위시리스트/구매 페이지**  | **로그인&회원가입/<br>리뷰 페이지/개인 정보 설정**  |
 | [박지은](https://github.com/zinapark) | [이유진]() |
 | <img src="https://avatars.githubusercontent.com/u/226252328?v=4" width="200"/> | <img src="https://avatars.githubusercontent.com/u/226252773?v=4" width="200"/> |
 | **PL** | **서기** |
-| **디자인 총괄<br>반찬 목록&상세**  | **판매자 반찬등록&관리<br>/구매자&판매자 마이페이지** |
+| **디자인 총괄<br>반찬 목록&상세/서비스 소개**  | **마이페이지 및 연관 하위 페이지<br>사용자 알림 기능 구현** |
 
 
 ## 회의 기록
