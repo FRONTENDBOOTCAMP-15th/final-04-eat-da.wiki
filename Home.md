@@ -26,7 +26,7 @@
 | [박지은](https://github.com/zinapark) | [이유진]() |
 | <img src="https://avatars.githubusercontent.com/u/226252328?v=4" width="200"/> | <img src="https://avatars.githubusercontent.com/u/226252773?v=4" width="200"/> |
 | **PL** | **서기** |
-| **디자인 총괄<br>반찬 목록&상세/서비스 소개**  | **마이페이지 및 연관 하위 페이지<br>사용자 알림 기능 구현** |
+| **디자인 총괄<br>반찬 목록&상세/서비스 소개**  | **마이페이지 및 연관 하위 페이지<br>공유주방/알람** |
 
 
 ## 회의 기록
